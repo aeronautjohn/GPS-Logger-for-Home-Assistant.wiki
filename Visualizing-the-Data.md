@@ -12,13 +12,16 @@ The best way I know to visualize this is using `Grafana’. Here’s the method 
 
 3. Configure `geomap`. I recommend using “OpenStreetMap” as the base layer and `Route(Beta)` as the first layer.
 
-4. Add your data Query. I used this:
+4. Select your database, then add your data query:
 
-`SELECT 
+```
+SELECT 
     timestamp,
     latitude,
     longitude
 FROM 
     gps_data
 ORDER BY 
-    timestamp ASC; `
+    timestamp ASC; 
+```
+
